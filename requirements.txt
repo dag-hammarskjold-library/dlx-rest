@@ -16,7 +16,7 @@ itsdangerous==2.2.0
 mongoengine==0.29.3
 rdflib==7.6.0
 py==1.11.0
-pyparsing==3.3.3
+pyparsing==3.3.4
 python-ulid==4.2.0
 troposphere==4.11.1
 typing-extensions==4.16.0
